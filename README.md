@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/universo.svg" alt="Universo Livi — un universo de ideas" width="100%">
+  <img src="assets/universo-livi.webp" alt="Universo Livi — logotipo oficial, galaxia dorada y estrellas" width="460">
 </p>
 
 <h1 align="center">✦ Universo Livi ✦</h1>
