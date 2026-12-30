@@ -1,0 +1,21 @@
+# Nunca publicar secretos, claves ni datos reales
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.keystore
+*.jks
+*.pem
+*.key
+*.kdbx
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+*PRIVAD*
+*privad*
+# Los binarios aprobados se distribuyen en Releases
+*.exe
+*.apk
+*.zip
