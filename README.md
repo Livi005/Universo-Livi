@@ -41,7 +41,7 @@ Cada una tiene su propia luz, su identidad y su ritmo. Algunas ya están listas 
 | <img src="assets/sirmea.webp" width="80" alt="Sirmea"><br>**Sirmea** | Gestión escolar para organizar información y procesos educativos. | En preparación |
 | <img src="assets/zubenia.webp" width="80" alt="Zubenia"><br>**Zubenia** | Análisis, planificación y balance de créditos académicos para docentes. | En pruebas |
 | <img src="assets/doc-recovery.png" width="80" alt="Document Recovery"><br>**Document Recovery** | Recuperación y conversión documental; un espacio de trabajo para documentos recuperados. | En pruebas |
-| <img src="assets/escaner-pdf.webp" width="80" alt="Escáner PDF"><br>**Escáner PDF** | Captura y digitalización de documentos, firmas y marcas en PDF. | Funcional; publicación pendiente |
+| <img src="assets/alcor.webp" width="80" alt="Alcor — Escáner PDF"><br>**Alcor** | Captura y digitalización de documentos, firmas y marcas en PDF. | Funcional; publicación pendiente |
 | <img src="assets/alhena.png" width="80" alt="Alhena"><br>**Alhena** | Voz a texto y texto a voz; herramienta independiente y futura integración con otras aplicaciones. | En pruebas |
 | <img src="assets/provia.png" width="80" alt="Provia"><br>**Provia** | Gestión de proyectos, tareas, documentación y seguimiento. | En pruebas |
 | <img src="assets/kairo.webp" width="80" alt="Kairo (logotipo Kairon)"><br>**Kairo** | Simulador de vida social con personajes y relaciones que evolucionan. | Prototipo; en desarrollo |
