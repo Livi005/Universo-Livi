@@ -42,6 +42,8 @@ Mi proyecto de creación de herramientas, software, juegos y experiencias digita
 | <img src="assets/provia.png" width="80" alt="Provia"><br>**Provia** | Gestión de proyectos, tareas, documentación y seguimiento. | En desarrollo |
 | **Kairo** | Simulador de vida social con personajes y relaciones que evolucionan. | Prototipo; en desarrollo |
 
+**Demostraciones existentes (acceso autorizado):** [Horologium](https://horologium-livi-demo.idealbough.chatgpt.site) · [Gestión escolar (demo anterior, Sirmea)](https://sirmea-gestion-escolar.idealbough.chatgpt.site).
+
 Las aplicaciones propias no publican necesariamente su código fuente: aquí encontrarás sus fichas y enlaces oficiales a las versiones autorizadas cuando estén disponibles.
 
 ## ✦ Nandoliv
@@ -57,8 +59,10 @@ Estudio web de Olivia y María Fernanda. Creamos tiendas en línea, catálogos d
 
 | Proyecto | Descripción | Estado de distribución |
 | :---: | :--- | :--- |
-| <img src="assets/sisters-admin.png" width="80" alt="Las Sister's Admin"><br>**Las Sister’s Admin** | Ventas, inventario y caja. | En pruebas; distribución autorizada |
+| <img src="assets/sisters-admin.png" width="80" alt="Las Sister's Admin"><br>**Las Sister’s Admin** | Ventas, inventario y caja. | En pruebas; publicación pendiente |
 | <img src="assets/sisters-client.png" width="80" alt="Las Sister's Client"><br>**Las Sister’s Client** | Aplicación de catálogo para clientes del negocio. | No publicada |
+
+[Demostración web de Las Sister’s](https://las-sisters-tienda.idealbough.chatgpt.site) · Acceso autorizado; no es una descarga pública.
 
 ## ✦ Constelación académica
 
