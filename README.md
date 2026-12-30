@@ -2,9 +2,9 @@
   <img src="assets/universo-livi.webp" alt="Universo Livi — logotipo oficial, galaxia dorada y estrellas" width="460">
 </p>
 
-<h1 align="center">✦ Universo Livi ✦</h1>
+<h1 align="center">✦ Proyectos para curiosos, soñadores y quienes necesitan una herramienta ✦</h1>
 
-<p align="center"><strong>Un pequeño universo de ideas, código y cosas que espero que te hagan la vida un poquito más fácil.</strong></p>
+<p align="center"><strong>Y para quienes miran las estrellas y se preguntan: ¿y si creamos algo nuevo?</strong></p>
 
 <p align="center">
   <a href="#-ibastelia"><img alt="Ibastelia" src="https://img.shields.io/badge/Ibastelia-Explorar-5145A6?style=for-the-badge"></a>
@@ -17,11 +17,11 @@
 
 ## ✧ Antes de despegar
 
-Bienvenido a mi rincón del universo. Puedes entrar si eres curioso, si necesitas una herramienta, si te apasiona la tecnología o si simplemente te perdiste entre tantas pestañas de GitHub. 😄
+**Universo Livi** es un espacio de desarrollo, exploración y creación de software, herramientas, juegos y experiencias digitales. Aquí conviven proyectos académicos, experimentos, productos propios y trabajos en colaboración.
 
-Soy **Olivia Ibañez Mustelier**, graduada de Ciencias de la Computación. Aquí reúno proyectos académicos, experimentos, productos propios y trabajos en colaboración. Algunas estrellas ya brillan; otras todavía están en formación.
+Algunas estrellas ya brillan; otras todavía están en formación. No necesitas saber programar para explorar este universo: cuando una aplicación esté lista, encontrarás su descarga y una guía para utilizarla.
 
-No necesitas saber programar para explorar este universo. Quiero que, cuando una aplicación esté lista para usar, puedas descargarla, abrirla y encontrar una guía clara.
+Si llegaste por casualidad, tranquilo: hasta los mejores descubrimientos comienzan con una pestaña de más. 😄
 
 ## ✦ Ibastelia
 
@@ -50,7 +50,7 @@ Las aplicaciones propias no publican necesariamente su código fuente: aquí enc
 
 <p align="center"><a href="https://nandoliv.ibanezmustelier.workers.dev/"><img src="https://nandoliv.ibanezmustelier.workers.dev/assets/nandoliv-logo.png" width="155" alt="Nandoliv"></a></p>
 
-Estudio web de Olivia y María Fernanda. Creamos tiendas en línea, catálogos digitales y sitios web adaptados a la identidad y necesidades de cada negocio.
+Estudio web desarrollado en colaboración con María Fernanda. Creamos tiendas en línea, catálogos digitales y sitios web adaptados a la identidad y necesidades de cada negocio.
 
 - [Visitar Nandoliv](https://nandoliv.ibanezmustelier.workers.dev/)
 - [Explorar el estudio web](https://nandoliv.idealbough.chatgpt.site)
@@ -109,4 +109,3 @@ Cada entrega debe identificar su versión, requisitos y cómo comprobarla, con d
 
 <p align="center">✧　 ·　 ✦　 ·　 ✧</p>
 <p align="center">Hecho con curiosidad, ganas de aprender y un número de pestañas abiertas que prefiero no contar.</p>
-<p align="center"><a href="https://github.com/Livi005">Olivia Ibañez Mustelier · VIVI</a></p>
