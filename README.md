@@ -27,28 +27,32 @@ Si llegaste por casualidad, tranquilo: hasta los mejores descubrimientos comienz
 
 <p align="center"><img src="assets/ibastelia.png" alt="Logotipo de Ibastelia" width="180"></p>
 
-Mi proyecto de creación de herramientas, software, juegos y experiencias digitales. Cada producto tiene su propia identidad; todos comparten un mismo espíritu: hacer tecnología útil, accesible y bonita.
+Ibastelia es mi constelación de herramientas, software, juegos y experiencias digitales. Cada estrella nace de una idea, una necesidad o una pregunta; juntas forman pequeños mundos que buscan hacer la tecnología útil, accesible y bonita.
 
 **[Explorar el catálogo de Ibastelia](https://ibastelia.idealbough.chatgpt.site)** · El sitio actualmente requiere acceso autorizado; su publicación abierta está pendiente.
+
+### ✧ Mis pequeñas constelaciones
+
+Cada una tiene su propia luz, su identidad y su ritmo. Algunas ya están listas para brillar; otras siguen creciendo.
 
 | Estrella | Qué es | Estado de distribución |
 | :---: | :--- | :--- |
 | <img src="assets/horologium.png" width="80" alt="Horologium"><br>**Horologium** | Agenda, tareas, hábitos y planificación personal. | En pruebas |
-| **Cirmea** | Gestión escolar para organizar información y procesos educativos. | En preparación |
-| **Zubenia** | Herramienta para docentes y análisis de resultados. | En pruebas |
+| <img src="assets/sirmea.webp" width="80" alt="Sirmea"><br>**Sirmea** | Gestión escolar para organizar información y procesos educativos. | En preparación |
+| <img src="assets/zubenia.webp" width="80" alt="Zubenia"><br>**Zubenia** | Análisis, planificación y balance de créditos académicos para docentes. | En pruebas |
 | <img src="assets/doc-recovery.png" width="80" alt="Document Recovery"><br>**Document Recovery** | Recuperación y conversión documental; un espacio de trabajo para documentos recuperados. | En pruebas |
-| **Escáner PDF** | Captura y digitalización de documentos. | En desarrollo |
-| <img src="assets/alhena.png" width="80" alt="Alhena"><br>**Alhena** | Voz a texto y texto a voz; herramienta independiente y futura integración con otras aplicaciones. | En desarrollo |
-| <img src="assets/provia.png" width="80" alt="Provia"><br>**Provia** | Gestión de proyectos, tareas, documentación y seguimiento. | En desarrollo |
-| **Kairo** | Simulador de vida social con personajes y relaciones que evolucionan. | Prototipo; en desarrollo |
+| <img src="assets/escaner-pdf.webp" width="80" alt="Escáner PDF"><br>**Escáner PDF** | Captura y digitalización de documentos, firmas y marcas en PDF. | Funcional; publicación pendiente |
+| <img src="assets/alhena.png" width="80" alt="Alhena"><br>**Alhena** | Voz a texto y texto a voz; herramienta independiente y futura integración con otras aplicaciones. | En pruebas |
+| <img src="assets/provia.png" width="80" alt="Provia"><br>**Provia** | Gestión de proyectos, tareas, documentación y seguimiento. | En pruebas |
+| <img src="assets/kairo.webp" width="80" alt="Kairo (logotipo Kairon)"><br>**Kairo** | Simulador de vida social con personajes y relaciones que evolucionan. | Prototipo; en desarrollo |
 
-**Demostraciones existentes (acceso autorizado):** [Horologium](https://horologium-livi-demo.idealbough.chatgpt.site) · [Gestión escolar (demo anterior, Sirmea)](https://sirmea-gestion-escolar.idealbough.chatgpt.site).
+**Demostraciones existentes (acceso autorizado):** [Horologium](https://horologium-livi-demo.idealbough.chatgpt.site) · [Sirmea (demo)](https://sirmea-gestion-escolar.idealbough.chatgpt.site).
 
 Las aplicaciones propias no publican necesariamente su código fuente: aquí encontrarás sus fichas y enlaces oficiales a las versiones autorizadas cuando estén disponibles.
 
 ## ✦ Nandoliv
 
-<p align="center"><a href="https://nandoliv.ibanezmustelier.workers.dev/"><img src="https://nandoliv.ibanezmustelier.workers.dev/assets/nandoliv-logo.png" width="155" alt="Nandoliv"></a></p>
+<p align="center"><a href="https://nandoliv.ibanezmustelier.workers.dev/"><img src="assets/nandoliv.webp" width="155" alt="Nandoliv"></a></p>
 
 Estudio web desarrollado en colaboración con María Fernanda. Creamos tiendas en línea, catálogos digitales y sitios web adaptados a la identidad y necesidades de cada negocio.
 
